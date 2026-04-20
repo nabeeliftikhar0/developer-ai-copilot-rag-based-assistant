@@ -1,0 +1,16 @@
+.DS_Store
+
+# .NET
+bin/
+obj/
+.vs/
+
+# Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.env.local
+
+# Local app data (uploads, chat history, indexes)
+backend/src/Api/.data/
+
